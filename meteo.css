@@ -1,0 +1,58 @@
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:white;
+padding:30px;
+border-radius:12px;
+width:400px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transition:0.5s;
+}
+
+input{
+width:70%;
+padding:10px;
+border-radius:8px;
+border:1px solid #ccc;
+margin-bottom:10px;
+}
+
+button{
+padding:10px 15px;
+background:#4facfe;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin:2px;
+}
+
+button:hover{
+background:#2f80ed;
+}
+
+#weatherResult img{
+margin:10px 0;
+}
+
+.forecast-cards{
+display:flex;
+justify-content:space-between;
+margin-top:15px;
+}
+
+.forecast-card{
+background:#f5f7ff;
+padding:10px;
+border-radius:8px;
+width:30%;
+}

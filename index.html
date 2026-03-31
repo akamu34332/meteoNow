@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>MeteoNow Pro</title>
+<link rel="stylesheet" href="meteo.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🌤 MeteoNow Pro</h1>
+
+<input type="text" id="cityInput" placeholder="Saisir une ville">
+<button id="searchBtn">Rechercher</button>
+<button id="geoBtn">Ma position</button>
+
+<div id="weatherResult">
+  <h2 id="city"></h2>
+  <img id="icon" src="" alt="" style="width:100px">
+  <p id="temperature"></p>
+  <p id="description"></p>
+  <p id="humidity"></p>
+  <p id="wind"></p>
+</div>
+
+<div id="forecast">
+  <h3>Prévisions 3 jours</h3>
+  <div id="forecastCards" class="forecast-cards"></div>
+</div>
+
+</div>
+
+<script src="meteo.js"></script>
+</body>
+</html>
